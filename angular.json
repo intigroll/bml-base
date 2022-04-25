@@ -15,12 +15,11 @@
       },
       "root": "",
       "sourceRoot": "src",
-      "prefix": "bml",
+      "prefix": "app",
       "architect": {
         "build": {
           "builder": "@angular-devkit/build-angular:browser",
           "options": {
-            "baseHref": "/app/",
             "outputPath": "dist/bml-base",
             "index": "src/index.html",
             "main": "src/main.ts",
@@ -32,8 +31,7 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.scss",
-              "src/bml-theme.scss"
+              "src/styles.scss"
             ],
             "scripts": []
           },
@@ -66,33 +64,6 @@
               "extractLicenses": false,
               "sourceMap": true,
               "namedChunks": true
-            },
-            "test": {
-              "budgets": [
-                {
-                  "type": "initial",
-                  "maximumWarning": "1mb",
-                  "maximumError": "10mb"
-                },
-                {
-                  "type": "anyComponentStyle",
-                  "maximumWarning": "4kb",
-                  "maximumError": "6kb"
-                }
-              ],
-              "fileReplacements": [
-                {
-                  "replace": "src/environments/environment.ts",
-                  "with": "src/environments/environment.test.ts"
-                }
-              ],
-              "outputHashing": "all",
-              "buildOptimizer": false,
-              "optimization": false,
-              "vendorChunk": true,
-              "extractLicenses": false,
-              "sourceMap": true,
-              "namedChunks": true
             }
           },
           "defaultConfiguration": "production"
@@ -105,9 +76,6 @@
             },
             "development": {
               "browserTarget": "bml-base:build:development"
-            },
-            "test": {
-              "browserTarget": "bml-base:build:test"
             }
           },
           "defaultConfiguration": "development"
@@ -131,8 +99,7 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.scss",
-              "src/bml-theme.scss"
+              "src/styles.scss"
             ],
             "scripts": []
           }

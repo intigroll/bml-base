@@ -1,11 +1,5 @@
 /* To learn more about this file see: https://angular.io/config/tsconfig. */
 {
-  "angularCompilerOptions": {
-    "enableI18nLegacyMessageIdFormat": false,
-    "strictInjectionParameters": true,
-    "strictInputAccessModifiers": true,
-    "strictTemplates": true
-  },
   "compileOnSave": false,
   "compilerOptions": {
     "baseUrl": "./",
@@ -27,32 +21,12 @@
     "lib": [
       "es2020",
       "dom"
-    ],
-    "paths": {
-      "@components/*": [
-        "src/app/components/*"
-      ],
-      "@consts/*": [
-        "src/app/consts/*"
-      ],
-      "@interfaces/*": [
-        "src/app/interfaces/*"
-      ],
-      "@pages/*": [
-        "src/app/pages/*"
-      ],
-      "@services/*": [
-        "src/app/services/*"
-      ],
-      "@type/*": [
-        "src/app/types/*"
-      ],
-      "@themes/*": [
-        "src/themes/*"
-      ],
-      "@ui/*": [
-        "src/app/components/ui/*"
-      ]
-    }
+    ]
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
   }
 }
