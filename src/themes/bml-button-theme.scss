@@ -1,0 +1,38 @@
+@use 'sass:map';
+@use '@angular/material' as mat;
+
+@mixin color($theme) {
+    $color-config: mat.get-color-config($theme);
+    $primary-palette: map.get($color-config, 'primary');
+    $accent-palette: map.get($color-config, 'accent');
+
+    button.mat-button, button.mat-flat-button, button.mat-raised-button {
+        min-width: 160px;
+    }
+
+    button.mat-icon-button {
+        border-radius: 4px;
+        box-shadow: 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0px 2px 2px 0px rgba(0, 0, 0, 0.14), 0px 1px 5px 0px rgba(0, 0, 0, 0.12);
+    }
+
+    button.mat-primary {
+        background-color: mat.get-color-from-palette($primary-palette, 500);
+        span.mat-button-wrapper {
+            color: mat.get-color-from-palette($accent-palette, 50);
+        }
+    }
+
+    button.mat-accent {
+        background-color: mat.get-color-from-palette($accent-palette, 50);
+        border: 1px solid  mat.get-color-from-palette($primary-palette, 500);
+        span.mat-button-wrapper {
+            color: mat.get-color-from-palette($primary-palette, 500);
+        }
+    }
+}
+@mixin theme($theme) {
+  $color-config: mat.get-color-config($theme);
+    @if $color-config != null {
+        @include color($theme)
+    }
+}

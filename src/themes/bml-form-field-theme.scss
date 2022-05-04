@@ -1,0 +1,60 @@
+@use 'sass:map';
+@use '@angular/material' as mat;
+
+@mixin color($theme) {
+    $color-config: mat.get-color-config($theme);
+    $primary-palette: map.get($color-config, 'primary');
+    $accent-palette: map.get($color-config, 'accent');
+
+    .mat-form-field {
+        margin: 5px;
+        .mat-form-field-flex {
+            background-color: mat.get-color-from-palette($accent-palette, 50);
+        }
+    }
+    .mat-form-field-appearance-outline {
+        .mat-form-field-outline {
+          color:  mat.get-color-from-palette($accent-palette, 400);
+        }
+
+        .mat-form-field-outline-thick {
+          color:  mat.get-color-from-palette($primary-palette, 50);
+        }
+        &.mat-focused {
+          .mat-form-field-outline-thick {
+            color:  mat.get-color-from-palette($accent-palette, 400);
+          }
+          .mat-form-field-outline {
+            color: mat.get-color-from-palette($primary-palette, 500);
+          }
+        }
+    }
+    .mat-form-field.width-25 {
+        width: 25%;
+    }
+    .mat-form-field.width-50 {
+        width: 49%;
+    }
+    .mat-form-field.width-75 {
+        width: 75%;
+    }
+    .mat-form-field.width-100 {
+        width: 100%;
+    }
+    .mat-form-field.flex-grow-2 {
+        flex-grow: 2;
+    }
+    .mat-form-field.flex-grow-1 {
+        flex-grow: 1;
+    }
+    .limitation {
+        float: right;
+        color: mat.get-color-from-palette($accent-palette, 800);
+    }
+}
+@mixin theme($theme) {
+    $color-config: mat.get-color-config($theme);
+    @if $color-config != null {
+        @include color($theme);
+    }
+}

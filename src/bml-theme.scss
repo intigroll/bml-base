@@ -1,0 +1,75 @@
+@use '@angular/material' as mat;
+@use '../node_modules/@angular/material/theming';
+@use './themes/bml-button-theme.scss' as button;
+@use './themes/bml-form-field-theme.scss' as formField;
+@use './themes/bml-tag-list-theme.scss' as tagList;
+@use './themes/bml-select-theme.scss' as select;
+@use './themes/bml-dialog-theme' as dialog;
+
+@include mat.core();
+
+$md-bml-primary: (
+     50: #fee4ea,
+    100: #fdbccb,
+    200: #fb90a8,
+    300: #f86486,
+    400: #f4436c,
+    500: #f02754,
+    600: #e02152,
+    700: #ca1c4f,
+    800: #b6144c,
+    900: #920847,
+    contrast: (
+        50 : #000000,
+        100 : #000000,
+        200 : #000000,
+        300 : #000000,
+        400 : #000000,
+        500 : #ffffff,
+        600 : #ffffff,
+        700 : #ffffff,
+        800 : #ffffff,
+        900 : #ffffff,
+    )
+);
+$md-bml-secondary: (
+    50 : #ffffff,
+    100 : #f8f8f8,
+    200 : #fafafa,
+    300 : #EEF0F4,
+    400 : #0000001F,
+    500 : #00000024,
+    600 : #00000033,
+    700 : #00000026,
+    800 : #A9AEB9,
+    900 : #72757C,
+    contrast: (
+        50 : #000000,
+        100 : #000000,
+        200 : #000000,
+        300 : #000000,
+        400 : #000000,
+        500 : #ffffff,
+        600 : #ffffff,
+        700 : #ffffff,
+        800 : #ffffff,
+        900 : #ffffff,
+    )
+);
+
+$bml-theme: mat.define-light-theme((
+ color: (
+   primary: $md-bml-primary,
+   accent: $md-bml-secondary,
+ ),
+ typography: mat.define-typography-config(
+    $font-family: 'Barlow',
+  )
+));
+
+@include mat.all-component-themes($bml-theme);
+@include button.theme($bml-theme);
+@include formField.theme($bml-theme);
+@include tagList.theme($bml-theme);
+@include select.theme($bml-theme);
+@include dialog.theme($bml-theme);
