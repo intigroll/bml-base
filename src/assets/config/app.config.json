@@ -1,0 +1,32 @@
+{
+  "instance": "swe",
+  "customers": [
+    {
+      "shortName": "swe",
+      "name": "Stadtwerke Erfurt",
+      "homeUri": "swe.apps.bauhausmobilitylab.de/",
+      "roles": [
+        "swe-user-role",
+        "swe-admin-role"
+      ]
+    },
+    {
+      "shortName": "ap5",
+      "name": "Arbeitspaket 5",
+      "homeUri": "ap5.apps.bauhausmobilitylab.de/",
+      "roles": [
+        "ap5-user-role",
+        "ap5-admin-role"
+      ]
+    },
+    {
+      "shortName": "ap6",
+      "name": "Arbeitspaket 6",
+      "homeUri": "ap6.apps.bauhausmobilitylab.de/",
+      "roles": [
+        "ap6-user-role",
+        "ap6-admin-role"
+      ]
+    }
+  ]
+}
