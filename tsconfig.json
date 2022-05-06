@@ -32,6 +32,9 @@
       "@components/*": [
         "src/app/components/*"
       ],
+      "@config/*": [
+        "src/assets/config/*"
+      ],
       "@consts/*": [
         "src/app/consts/*"
       ],
