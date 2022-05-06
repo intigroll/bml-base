@@ -1,0 +1,15 @@
+.avatar {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+}
+.avatar .mat-icon {
+  font-size: 3rem;
+  margin-left: 46px;
+  margin-right: 12px;
+}
+.avatar .name {
+  font-size: 2rem;
+  margin: 20px;
+}

@@ -5,6 +5,8 @@
 @use './themes/bml-tag-list-theme.scss' as tagList;
 @use './themes/bml-select-theme.scss' as select;
 @use './themes/bml-dialog-theme' as dialog;
+@use './themes/bml-mat-icon-theme' as icons;
+@use './themes/bml-headline-theme' as headline;
 
 @include mat.core();
 
@@ -73,3 +75,5 @@ $bml-theme: mat.define-light-theme((
 @include tagList.theme($bml-theme);
 @include select.theme($bml-theme);
 @include dialog.theme($bml-theme);
+@include icons.theme($bml-theme);
+@include headline.theme($bml-theme);

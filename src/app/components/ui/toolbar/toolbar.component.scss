@@ -1,0 +1,33 @@
+.toolbar {
+  align-items: center;
+  background-color: #fff;
+  box-shadow: 0 2px 8px #00000026;
+  height: 6em;
+  display: flex;
+  flex-direction: row;
+  padding: 0 30px;
+  position: sticky;
+  position: -webkit-sticky;
+  top: 0;
+  z-index: 1000;
+  h1 {
+    padding-left: 15px;
+    font-size: 4rem;
+  }
+}
+.mat-toolbar-row, .mat-toolbar-single-row {
+  height: 4em;
+}
+img {
+  cursor: pointer;
+  height: 50px;
+  width: 100px;
+}
+.flex-container {
+  flex-grow: 2;
+  align-items: center;
+}
+.client-selection {
+  flex-grow: 2;
+  align-items: center;
+}
