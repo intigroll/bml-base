@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import IconfigFile, { Customer } from '@interfaces/Iconfig-file';
 import { ReadAppConfigService } from '@services/read-app-config.service';
-import { environment } from '../environments/environment';
+import { environment } from '@environments/environment';
 
 @Component({
   selector: 'app-root',
