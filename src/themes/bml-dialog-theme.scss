@@ -23,10 +23,28 @@
     .mat-dialog-content-container {
       padding: 24px;
     }
+    .subtitle {
+      color: mat.get-color-from-palette($primary-palette, 500);
+      font-weight: bold;
+      margin: 2em 0 2em 0;
+    }
+    p {
+      font-style: italic;
+    }
+    span {
+      margin-right: 1em;
+    }
   }
   mat-dialog-actions {
     .mat-dialog-actions-container {
       padding: 24px;
+    }
+  }
+  .mat-dialog-title-container {
+    span {
+      mat-icon {
+        color: mat.get-color-from-palette($accent-palette, 50);
+      }
     }
   }
 }
