@@ -1,6 +1,9 @@
 {
   "common": {
     "bml": "Bauhaus.MobilityLab",
-    "userNamePlaceholder": "John Doe"
+    "userNamePlaceholder": "John Doe",
+    "save": "Speichern",
+    "abort": "Abbrechen",
+    "confirm": "Bestätigen"
   }
 }

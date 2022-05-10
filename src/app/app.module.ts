@@ -11,9 +11,12 @@ import { ToolbarComponent } from '@ui/toolbar/toolbar.component';
 import { UserComponent } from '@ui/toolbar/user/user.component';
 import { ClientSelectionComponent } from '@ui/toolbar/client-selection/client-selection.component';
 import { HeaderMenuComponent } from '@ui/toolbar/header-menu/header-menu.component';
+import { DialogComponent } from '@ui/dialog/dialog.component';
 
 import { MatIconModule } from '@angular/material/icon';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { MatDialogModule } from '@angular/material/dialog';
+import { MatButtonModule } from '@angular/material/button';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 
@@ -28,6 +31,7 @@ export function HttpLoaderFactory(http: HttpClient) {
     UserComponent,
     ClientSelectionComponent,
     HeaderMenuComponent,
+    DialogComponent,
   ],
   imports: [
     HttpClientModule,
@@ -48,6 +52,8 @@ export function HttpLoaderFactory(http: HttpClient) {
       },
     }),
     MatIconModule,
+    MatDialogModule,
+    MatButtonModule,
   ],
   providers: [],
   bootstrap: [AppComponent],

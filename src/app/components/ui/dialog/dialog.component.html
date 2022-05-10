@@ -1,13 +1,14 @@
 <div class="mat-dialog-title-container">
   <h2 mat-dialog-title>{{title}}</h2>
-  <button
-    *ngIf="onClose"
-    (click)="onClose()"
-    mat-icon-button color="primary"
-    aria-label="Close Button"
-  >
-    <mat-icon>highlight_off</mat-icon>
-  </button>
+  <ng-container *ngIf="onClose">
+    <button
+      (click)="onClose()"
+      mat-icon-button color="primary"
+      aria-label="Close Button"
+    >
+      <mat-icon>highlight_off</mat-icon>
+    </button>
+  </ng-container>
 </div>
 <mat-dialog-content>
   <div class="mat-dialog-content-container">
@@ -21,14 +22,14 @@
         (click)="onClose()"
         mat-button
         color="accent"
-      >Abbrechen</button>
+      >{{'common.abort' | translate}}</button>
     </ng-container>
     <ng-container *ngIf="onConfirm">
       <button
         (click)="onConfirm()"
         mat-button
         color="primary"
-      >Speichern</button>
+      >{{'common.confirm' | translate}}</button>
     </ng-container>
   </div>
 </mat-dialog-actions>
