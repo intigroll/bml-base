@@ -1,4 +1,4 @@
-type customer = {
+export type Customer = {
   shortName: string;
   name: string;
   homeUri: string,
@@ -7,7 +7,7 @@ type customer = {
 
 interface IconfigFile {
   instance: string;
-  customers: customer[];
+  customers: Customer[];
 }
 
 export default IconfigFile;

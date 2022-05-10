@@ -35,8 +35,11 @@
       "@config/*": [
         "src/assets/config/*"
       ],
-      "@consts/*": [
-        "src/app/consts/*"
+      "@const/*": [
+        "src/app/const/*"
+      ],
+      "@environments/*":[
+        "src/environments/*"
       ],
       "@interfaces/*": [
         "src/app/interfaces/*"
