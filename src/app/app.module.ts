@@ -20,6 +20,8 @@ import { MatButtonModule } from '@angular/material/button';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 
+import routing from './app-routing';
+
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, 'assets/i18n/', '.json');
 }
@@ -54,6 +56,7 @@ export function HttpLoaderFactory(http: HttpClient) {
     MatIconModule,
     MatDialogModule,
     MatButtonModule,
+    routing,
   ],
   providers: [],
   bootstrap: [AppComponent],
